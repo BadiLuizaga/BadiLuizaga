@@ -18,7 +18,7 @@ Desarrollando soluciones tecnológicas mediante ingeniería de software, desarro
 - 💻 Desarrollo **Full Stack** y la arquitectura de software.
 - 🚀 Desarrollo aplicaciones web, móviles y sistemas empresariales.
 - 🤖 Machine Learning e integración de inteligencia artificial.
-- ☁️ Interesado en infraestructura Cloud, DevOps y soluciones SaaS.
+- ☁️ Infraestructura Cloud, DevOps y soluciones SaaS.
 
 ---
 
