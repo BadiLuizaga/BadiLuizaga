@@ -15,9 +15,9 @@ Desarrollando soluciones tecnológicas mediante ingeniería de software, desarro
 ###  Sobre mí
 
 - 🎓 Estudiante de **8vo semestre de Ingeniería de Sistemas** en la UAGRM.
-- 💻 Interesado en el desarrollo **Full Stack** y la arquitectura de software.
+- 💻 Desarrollo **Full Stack** y la arquitectura de software.
 - 🚀 Desarrollo aplicaciones web, móviles y sistemas empresariales.
-- 🤖 Explorando Machine Learning e integración de inteligencia artificial.
+- 🤖 Machine Learning e integración de inteligencia artificial.
 - ☁️ Interesado en infraestructura Cloud, DevOps y soluciones SaaS.
 
 ---
